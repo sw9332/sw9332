@@ -79,5 +79,5 @@ https://cafe.naver.com/o2cube/3310
 ## Links
 
 - **YouTube:** https://www.youtube.com/@seonwook_15
-- **PLAYINIT:** playinit.net/users/SW9332
+- **PLAYINIT:** https://playinit.net/users/SW9332
 - **GitHub:** https://github.com/sw9332
