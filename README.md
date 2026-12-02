@@ -43,7 +43,7 @@ Alongside game development, I have been studying graphics programming with Direc
 | Project | Genre | Role | Period |
 |---|---|---|---|
 | LAST HUMAN | 3D Action Adventure | Planning / Programming | 2026.10 - Present |
-| CAT JUMP | 3D Platformer | Planning / Programming | 2026.10 - Present |
+| THE LIBRARY CAT | 3D Platformer | Planning / Programming | 2026.10 - Present |
 | AFTERUNE | 3D Action Survival | Planning / Programming | 2026.11 - Present |
 | OVERDRIVE | 3D Arcade Racing | Planning / Programming | 2026.11 - Present |
 | UNDEAD PROTOCOL | 3D FPS Roguelike | Planning / Programming | 2025.09 - 2026.06 |
