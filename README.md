@@ -43,12 +43,19 @@ Alongside game development, I have been studying graphics programming with Direc
 | Project | Genre | Role | Period |
 |---|---|---|---|
 | LAST HUMAN | 3D Action Adventure | Planning / Programming | 2026.10 - Present |
-| THE LIBRARY CAT | 3D Platformer | Planning / Programming | 2026.10 - Present |
 | AFTERUNE | 3D Action Survival | Planning / Programming | 2026.11 - Present |
+| THE LIBRARY CAT | 3D Platformer | Planning / Programming | 2026.10 - Present |
 | OVERDRIVE | 3D Arcade Racing | Planning / Programming | 2026.11 - Present |
 | UNDEAD PROTOCOL | 3D FPS Roguelike | Planning / Programming | 2025.09 - 2026.06 |
 | Space Runner | 3D Running Action | Planning / Programming | 2025.04 - 2025.06 |
 | Casual Runner | 2D Running Action | Planning / Programming | 2024.03 - 2024.06 |
+
+
+Playable versions of **AFTERUNE** and **THE LIBRARY CAT** are available at the link below.
+
+**AFTERUNE**: https://playinit.net/games/afterune
+
+**THE LIBRARY CAT**: https://playinit.net/games/the-library-cat
 
 ## Team Projects
 
