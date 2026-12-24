@@ -15,6 +15,7 @@ Alongside game development, I have been studying graphics programming with Direc
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square" />
 </p>
