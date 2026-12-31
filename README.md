@@ -4,7 +4,7 @@ I am a university student majoring in Game Software.
 
 I primarily develop games using Unity, with a focus on game client programming in C#. Through various team projects, I have gained practical experience in game design, programming, team collaboration, and project management.
 
-Alongside game development, I have been studying graphics programming with DirectX. I have explored how graphics frameworks are structured, as well as core concepts such as the rendering pipeline, lighting, and animation. I have also applied what I learned by developing a game using DirectX, gaining practical experience in low-level graphics programming.
+Alongside game development, I have been studying graphics programming with DirectX 11. I have explored how graphics frameworks are structured—covering the rendering pipeline, lighting, shadow mapping, post-processing, and skeletal animation—and built a custom 3D game engine in C++ featuring an integrated Dear ImGui editor, component/prefab system, and C++ script hot-reloading. By developing a playable game on top of my own engine, I have gained practical experience in both low-level graphics and engine architecture.
 
 ---
 
@@ -72,8 +72,6 @@ The description and build files for the game ISOLATION are available at the link
 
 https://cafe.naver.com/o2cube/3310
 
----
-
 ## Engine & Graphics
 
 | Project | Tech / API | Role | Period |
@@ -81,8 +79,6 @@ https://cafe.naver.com/o2cube/3310
 | [Custom Engine](https://github.com/sw9332/CustomEngine) | C++ / DirectX 11 | Engine & Graphics Programming | 2026.12 - Present |
 
 A custom game engine focused on rendering pipelines, engine architecture, and low-level graphics programming. Detailed features are documented in the repository above.
-
----
 
 ## Activities & Awards
 
