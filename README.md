@@ -74,6 +74,16 @@ https://cafe.naver.com/o2cube/3310
 
 ---
 
+## Engine & Graphics
+
+| Project | Tech / API | Role | Period |
+|---|---|---|---|
+| [Custom Engine](https://github.com/sw9332/CustomEngine) | C++ / DirectX 11 | Engine & Graphics Programming | 2026.12 - Present |
+
+A custom game engine focused on rendering pipelines, engine architecture, and low-level graphics programming. Detailed features are documented in the repository above.
+
+---
+
 ## Activities & Awards
 
 | Category | Activity | Period |
