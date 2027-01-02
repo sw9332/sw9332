@@ -37,7 +37,13 @@ Alongside game development, I have been studying graphics programming with Direc
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square" />
 </p>
 
----
+## Custom Engine & Graphics
+
+| Project | Tech / API | Role | Period |
+|---|---|---|---|
+| [Custom Engine](https://github.com/sw9332/CustomEngine) | C++ / DirectX 11 | Engine & Graphics Programming | 2026.12 - Present |
+
+A custom game engine focused on rendering pipelines, engine architecture, and low-level graphics programming. Detailed features are documented in the repository above.
 
 ## Personal Projects
 
@@ -72,14 +78,6 @@ The description and build files for the game ISOLATION are available at the link
 
 https://cafe.naver.com/o2cube/3310
 
-## Engine & Graphics
-
-| Project | Tech / API | Role | Period |
-|---|---|---|---|
-| [Custom Engine](https://github.com/sw9332/CustomEngine) | C++ / DirectX 11 | Engine & Graphics Programming | 2026.12 - Present |
-
-A custom game engine focused on rendering pipelines, engine architecture, and low-level graphics programming. Detailed features are documented in the repository above.
-
 ## Activities & Awards
 
 | Category | Activity | Period |
@@ -88,8 +86,6 @@ A custom game engine focused on rendering pipelines, engine architecture, and lo
 | Award | Excellence Award, 2025 Game Department Competition (ISOLATION) | 2026.02 |
 | Leadership | Team Leader of the `ISOLATION` Project | 2025.03 - 2026.02 |
 | Activity | Programmer of the `Click (찰칵)` Project | 2024.03 - 2025.02 |
-
----
 
 ## Links
 
